@@ -1,0 +1,13 @@
+{
+  "/dashboard/page": "app/dashboard/page.js",
+  "/login/page": "app/login/page.js",
+  "/owners/page": "app/owners/page.js",
+  "/patients/page": "app/patients/page.js",
+  "/vets/page": "app/vets/page.js",
+  "/api/kpis/route": "app/api/kpis/route.js",
+  "/api/owners/route": "app/api/owners/route.js",
+  "/api/patients/route": "app/api/patients/route.js",
+  "/appointments/page": "app/appointments/page.js",
+  "/api/appointments/route": "app/api/appointments/route.js",
+  "/api/vets/route": "app/api/vets/route.js"
+}
